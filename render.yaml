@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: openmail
+    runtime: static
+    buildCommand: tar -xf openmail-ai.tar && unzip -q openmail-ai.zip && cd openmail-ai/client && npm ci && npm run build
+    staticPublishPath: openmail-ai/client/dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
