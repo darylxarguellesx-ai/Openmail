@@ -1,0 +1,9 @@
+{
+  "name": "chatyumi",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Chatyumi: friendly open-source AI chat with accounts and cross-device sync",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.13" }
+}
